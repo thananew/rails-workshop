@@ -31,4 +31,12 @@ class PostTest < ActiveSupport::TestCase
     assert_not post.valid?
     assert_includes post.errors[:body], "can't be blank"
   end
+
+  test "post and tag are associated bidirectionally" do
+    post = Post.create!(title: "How to use ruby on rails", body:"I won't tell you")
+    tag = Tag.create!(name: "Ruby")
+    post.tags << tag
+    assert_includes post.tags, tag
+    assert_includes tag.posts, post
+  end
 end
