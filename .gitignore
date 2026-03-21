@@ -3,3 +3,10 @@ _bmad/
 _bmad-output/
 design-artifacts/
 .claude/
+
+# Ignore key files for decrypting credentials and more.
+/config/*.key
+
+
+/app/assets/builds/*
+!/app/assets/builds/.keep
