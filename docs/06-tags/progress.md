@@ -7,70 +7,35 @@ step: "Tags — has_many :through"
 
 ## Student Progress
 
-### [Student Name]
+### New
 
 **Checkpoint 1 (Green) — Join Table Understanding**
-- [ ] Pass / Fail
-- Q1 (columns in post_tags):
-- Q2 (why separate table):
-- Q3 (3 tags = how many rows):
-- Notes:
+- [x] Pass
+- Q1 (columns in post_tags): ✅ got post_id, tag_id
+- Q2 (why separate table): ✅ understood data normalization (renaming tag problem)
+- Q3 (3 tags = how many rows): ✅ answered 3
+- Notes: Strong intuition on join tables
 
 **Checkpoint 2 (Yellow) — Predict SQL**
-- [ ] Pass / Fail
-- Got double JOIN:
-- SQL accuracy:
-- Notes:
+- [x] Pass
+- Got double JOIN: ✅ (observed INNER JOIN in console)
+- SQL accuracy: ✅ saw bidirectional JOIN
+- Notes: Did console exploration, saw SQL output
 
 **Checkpoint 3 (Red) — Write Test**
-- [ ] Pass / Fail
-- Hints used: 0 / 1 / 2 / 3
-- Wrote test independently: Yes / No
-- Notes:
+- [x] Pass
+- Hints used: 0
+- Wrote test independently: Yes
+- Notes: Asked about .new vs .create independently — good curiosity. Added user correctly after being prompted.
 
 **Interaction Log**
--
--
--
+- [13:05] asked about dependent: :destroy on join table — tried-first
+- [13:10] asked difference between .new and .create — curiosity/why
+- [13:15] asked about .create vs .create! — curiosity/why
+- [13:20] asked about advanced many-to-many patterns — curiosity
 
 **Branch Summary**
-- [ ] Branch pushed and working
-- [ ] All migrations run
-- [ ] Tags CRUD functional
-- [ ] Bidirectional association confirmed
-- Notes:
-
----
-
-### [Student Name]
-
-**Checkpoint 1 (Green) — Join Table Understanding**
-- [ ] Pass / Fail
-- Q1 (columns in post_tags):
-- Q2 (why separate table):
-- Q3 (3 tags = how many rows):
-- Notes:
-
-**Checkpoint 2 (Yellow) — Predict SQL**
-- [ ] Pass / Fail
-- Got double JOIN:
-- SQL accuracy:
-- Notes:
-
-**Checkpoint 3 (Red) — Write Test**
-- [ ] Pass / Fail
-- Hints used: 0 / 1 / 2 / 3
-- Wrote test independently: Yes / No
-- Notes:
-
-**Interaction Log**
--
--
--
-
-**Branch Summary**
-- [ ] Branch pushed and working
-- [ ] All migrations run
-- [ ] Tags CRUD functional
-- [ ] Bidirectional association confirmed
-- Notes:
+- [x] Branch pushed and working
+- [x] All migrations run
+- [x] Bidirectional association confirmed
+- Notes: Completed all checkpoints independently
