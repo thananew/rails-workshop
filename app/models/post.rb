@@ -3,6 +3,8 @@ class Post < ApplicationRecord
 
   validate :cannot_edit_once_published
 
+  has_many :comments, dependent: :destroy
+
   private
 
   def cannot_edit_once_published
