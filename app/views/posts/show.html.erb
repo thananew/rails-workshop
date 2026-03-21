@@ -42,6 +42,8 @@
     </div>
   <% end %>
 
+  <%= image_tag @post.cover_image if @post.cover_image.attached? %>
+
   <% if user_signed_in? %>
     <h3 class="font-medium text-lg mt-6 mb-2">Add a comment</h3>
     <%= form_with(model: Comment.new, url: comments_path) do |f| %>
