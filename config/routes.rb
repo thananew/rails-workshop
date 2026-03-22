@@ -15,4 +15,5 @@ Rails.application.routes.draw do
 
   # Root path — localhost:3000 shows all posts
   root "posts#index"
+  mount ActionCable.server => "/cable"
 end

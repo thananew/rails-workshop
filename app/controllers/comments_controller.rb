@@ -21,7 +21,7 @@ class CommentsController < ApplicationController
     @comment = current_user.comments.build(comment_params)
 
     if @comment.save
-      redirect_to post_path(@comment.post), notice: "Comment was successfully created."
+      redirect_to post_path(@comment.post)
     else
       redirect_to post_path(comment_params[:post_id]), alert: "Comment could not be created."
     end
