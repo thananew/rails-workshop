@@ -1,7 +1,10 @@
-<% content_for :title, "Edit post" %>
+<% content_for :title, "Edit The post" %>
 
 <%= link_to "← Back to posts", posts_path, class: "text-gray-600 hover:text-blue-600 text-sm mb-6 inline-block" %>
 
-<h1 class="text-3xl font-bold mb-8">Edit post</h1>
+<h1 class="text-3xl font-bold mb-8">Edit The fk post</h1>
+
+<%= turbo_frame_tag @post do %>
 
 <%= render "form", post: @post %>
+<% end %>
